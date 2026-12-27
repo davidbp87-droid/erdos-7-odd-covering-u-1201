@@ -12,28 +12,43 @@ is open; a $25 prize is listed for a verifiable resolution (a
 counterexample would be such a system). This package is a **finite
 partial result** and claims no prize: every u(M) below is positive.
 
+
+## Correction (27 Dec 2026, reviewer verdict q711e3)
+
+**VERIFIED, conditions removed, novelty withdrawn.** The Erdős
+Problem a Day reviewer verified all 200 values and their own search
+confirms u(945) = 191 and u(1155) = 300, so the two conditional rows
+below are no longer conditional; the other rows need no solver
+beyond the disclosed MILP trust assumption. The values are **not
+new**: teorth/erdosproblems issue #797 (24 Dec 2026) listed u(M) for
+every odd M ≤ 9007 and all values here agree with it. We re-checked
+that agreement adversarially on 27 Dec 2026: `check_issue797.py`
+reconstructs the issue's values from its search-free bound T(M) plus
+its 398 listed exceptions and matches every row of `u_values.csv`
+(see `check_issue797.log`). This package is an independent
+recomputation with witnesses, not an extension. Check that
+repository's issues before extending any u(M) table further.
+
 ## Result (27 Dec 2026)
 
 `u_values.csv` gives u(M) for all 200 odd M with 803 ≤ M ≤ 1201
 (n = 401,…,600 in A399152), with a witnessing choice of residues for
-each M in `witnesses.jsonl`. This extends the OEIS page values
-(n ≤ 64, M ≤ 129), Bendkule's December 2026 table (aiXiv:2612.03873,
-n = 65,…,205, M ≤ 411) and the author's previous table M = 413,…,801
-(github.com/davidbp87-droid/erdos-7-odd-covering-u-table, reviewed
-VERIFIED at Erdős Problem a Day, submission sbyabr, 25 Dec 2026).
-Spot values: u(819) = 282, u(855) = 266, u(945) = 191 (conditional,
-see below), u(1035) = 330, u(1071) = 386, u(1155) = 300,
-u(1197) = 438. The smallest ratio u(M)/M in the range is
-191/945 ≈ 0.2021 at M = 945 (the conditional row); the smallest
-unconditional ratio is 346/1125 ≈ 0.3076 at M = 1125. In
-particular there is no odd covering system all of whose moduli divide
-some M ≤ 1201 (modulo the two disclosed trust assumptions below).
+each M in `witnesses.jsonl`. Originally presented as extending the
+OEIS page values, Bendkule's table and the author's M = 413,…,801
+table; see the correction above (issue #797 already listed this
+range). Spot values: u(819) = 282, u(855) = 266, u(945) = 191,
+u(1035) = 330, u(1071) = 386, u(1155) = 300, u(1197) = 438. The
+smallest ratio u(M)/M in the range is 191/945 ≈ 0.2021 at M = 945
+(now reviewer-confirmed, no longer conditional). In particular
+there is no odd covering system all of whose moduli divide some
+M ≤ 1201 (modulo the disclosed MILP trust assumption below).
 
 ## Method, by factorisation type
 
 Counts: 78 values M = pq, 60 prime powers, 23 values M = pqr,
 37 values by MILP, 1 value M = 1155 = 3·5·7·11 by Bendkule's formula,
-1 value M = 945 = 3³·5·7 conditional on Fang's formula.
+1 value M = 945 = 3³·5·7 by Fang's formula (both rows since
+confirmed by the reviewer's own search, 27 Dec 2026).
 
 - **Prime power p^a:** u = p^a − (p^a−1)/(p−1) (OEIS A399152 formula;
   the classes mod p, p², …, p^a can be chosen pairwise disjoint and
@@ -59,13 +74,15 @@ Counts: 78 values M = pq, 60 prime powers, 23 values M = pqr,
   u = 2qrs − 3(qr+qs+rs) + 2q + r + s + 3 = 300, with an exhibited
   annealing witness attaining it. Bendkule dual-verified this value
   by SCIP and HiGHS MILP; our own MILP did not prove optimality
-  within 240 s in a pilot. Exactness of this row rests on that
-  formula's lower bound.
+  within 240 s in a pilot. **Update 27 Dec 2026:** the Erdős Problem
+  a Day reviewer's own search confirms u(1155) = 300, so this row is
+  no longer conditional on the formula's lower bound.
 - **M = 945 = 3³·5·7:** Fang's formula (aiXiv:2611.03542, Nov 2026,
   not peer reviewed) gives u = 191; an annealing witness attains it
   and our MILP incumbent also reached 191 but did not prove
-  optimality in 900 s. Exactness of this row is conditional on
-  Fang's lower bound. (The other 3^a·q·r rows in range —
+  optimality in 900 s. **Update 27 Dec 2026:** the reviewer's own
+  search confirms u(945) = 191, so this row is no longer conditional
+  on Fang's lower bound. (The other 3^a·q·r rows in range —
   819, 855, 1035, 1071, 1197 — were proved optimal by MILP here and
   agree with Fang's formula, an independent cross-check.)
 - **Remaining 37 values:** exact MILP (HiGHS via scipy), minimising
@@ -83,15 +100,20 @@ Counts: 78 values M = pq, 60 prime powers, 23 values M = pqr,
 
 ## Verification
 
+`check_issue797.py` (stdlib only, added 27 Dec 2026): reconstructs
+issue #797's values (bound T(M) + 398 exceptions) and matches all
+200 rows; negative control included. See `check_issue797.log`.
+
 `verify7.py` (stdlib only): brute-force DFS recomputes u(M) for odd
 M ≤ 75 and matches OEIS A399152; checks completeness of the range,
 recomputes uncovered residues from every witness, checks all formula
 rows against the formulas above (including Fang's formula as a
 cross-check on the MILP-proved 3^a·q·r rows), u(M) > 0 throughout,
 and rejects a perturbed value (negative control). See `verify.log`
-and `solve.log`. MILP optimality for the 37 hard rows, Bendkule's
-lower bound for M = 1155 and Fang's lower bound for M = 945 are the
-trust assumptions; everything else is proved or brute-force checked.
+and `solve.log`. MILP optimality for the 37 hard rows is the remaining trust
+assumption (the M = 945 and M = 1155 conditions were removed by the
+reviewer's confirmation, 27 Dec 2026); everything else is proved or
+brute-force checked.
 
 ## Novelty check (27 Dec 2026, before computing)
 
@@ -100,20 +122,24 @@ no u(M) table beyond 801 located), OEIS A399152 (64 terms on the
 page; Bendkule to M = 411; no b-file/Links terms beyond 801 found in
 searches), Zenodo/DataCite December 2026 #7 deposits (min-modulus /
 distortion results, no u(M) tables), aiXiv Bendkule/Fang as cited.
-Dated negative search, not a proof of priority.
+Dated negative search, not a proof of priority. **Superseded
+27 Dec 2026:** the search missed teorth/erdosproblems issue #797
+(24 Dec 2026), which listed every odd M ≤ 9007; novelty is
+withdrawn (see correction above).
 
 ## Caveats
 
 - Finite table only; the Erdős–Selfridge question remains open.
-- 37 rows solver-trusted (HiGHS optimality, no certificate);
-  M = 1155 conditional on Bendkule's unrefereed formula;
-  M = 945 conditional on Fang's unrefereed formula.
+- 37 rows solver-trusted (HiGHS optimality, no certificate).
+  M = 945 and M = 1155 were conditional on unrefereed formulas as
+  submitted; both are now confirmed by the reviewer's own search.
 
 ## Reproduce
 
 ```
 python3 solve7.py 803 1201   # needs scipy; checkpoints into u_values.csv
 python3 verify7.py           # stdlib only
+python3 check_issue797.py    # cross-check vs issue #797, stdlib only
 python3 verify_milp2.py 833 845 891 925 1029 1089 1125 1175  # 2nd encoding
 ```
 
