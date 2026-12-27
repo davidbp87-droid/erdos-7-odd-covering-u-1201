@@ -1,0 +1,9 @@
+833 csv 648 milp2 648 20.3 s
+845 csv 606 milp2 606 0.3 s
+891 csv 370 milp2 370 29.8 s
+925 csv 678 milp2 678 19.0 s
+1029 csv 515 milp2 515 0.7 s
+1089 csv 497 milp2 497 15.3 s
+1125 csv 346 milp2 346 30.7 s
+1175 csv 868 milp2 868 11.6 s
+OK second encoding agrees on 8 MILP rows
