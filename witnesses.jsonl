@@ -1,0 +1,200 @@
+{"M": 803, "u": 719, "method": "pq formula", "residues": {"11": 0, "73": 0, "803": 1}}
+{"M": 805, "u": 495, "method": "pqr formula (proved in README)", "residues": {"5": 0, "7": 0, "23": 0, "35": 1, "115": 47, "161": 2, "805": 3}}
+{"M": 807, "u": 535, "method": "pq formula", "residues": {"3": 0, "269": 0, "807": 1}}
+{"M": 809, "u": 808, "method": "prime-power formula", "residues": {"809": 0}}
+{"M": 811, "u": 810, "method": "prime-power formula", "residues": {"811": 0}}
+{"M": 813, "u": 539, "method": "pq formula", "residues": {"3": 0, "271": 0, "813": 1}}
+{"M": 815, "u": 647, "method": "pq formula", "residues": {"5": 0, "163": 0, "815": 1}}
+{"M": 817, "u": 755, "method": "pq formula", "residues": {"19": 0, "43": 0, "817": 1}}
+{"M": 819, "u": 282, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "7": 0, "9": 4, "13": 0, "21": 5, "39": 8, "63": 25, "91": 22, "117": 28, "273": 248, "819": 1}}
+{"M": 821, "u": 820, "method": "prime-power formula", "residues": {"821": 0}}
+{"M": 823, "u": 822, "method": "prime-power formula", "residues": {"823": 0}}
+{"M": 825, "u": 283, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "5": 1, "11": 1, "15": 13, "25": 15, "33": 17, "55": 22, "75": 25, "165": 32, "275": 55, "825": 2}}
+{"M": 827, "u": 826, "method": "prime-power formula", "residues": {"827": 0}}
+{"M": 829, "u": 828, "method": "prime-power formula", "residues": {"829": 0}}
+{"M": 831, "u": 551, "method": "pq formula", "residues": {"3": 0, "277": 0, "831": 1}}
+{"M": 833, "u": 648, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"7": 0, "17": 1, "49": 45, "119": 85, "833": 2}}
+{"M": 835, "u": 663, "method": "pq formula", "residues": {"5": 0, "167": 0, "835": 1}}
+{"M": 837, "u": 407, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "27": 22, "31": 0, "93": 59, "279": 125, "837": 2}}
+{"M": 839, "u": 838, "method": "prime-power formula", "residues": {"839": 0}}
+{"M": 841, "u": 811, "method": "prime-power formula", "residues": {"29": 0, "841": 1}}
+{"M": 843, "u": 559, "method": "pq formula", "residues": {"3": 0, "281": 0, "843": 1}}
+{"M": 845, "u": 606, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "13": 0, "65": 61, "169": 46, "845": 1}}
+{"M": 847, "u": 642, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"7": 0, "11": 0, "77": 25, "121": 30, "847": 1}}
+{"M": 849, "u": 563, "method": "pq formula", "residues": {"3": 0, "283": 0, "849": 1}}
+{"M": 851, "u": 791, "method": "pq formula", "residues": {"23": 0, "37": 0, "851": 1}}
+{"M": 853, "u": 852, "method": "prime-power formula", "residues": {"853": 0}}
+{"M": 855, "u": 266, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "5": 0, "9": 1, "15": 8, "19": 1, "45": 13, "57": 8, "95": 52, "171": 43, "285": 119, "855": 2}}
+{"M": 857, "u": 856, "method": "prime-power formula", "residues": {"857": 0}}
+{"M": 859, "u": 858, "method": "prime-power formula", "residues": {"859": 0}}
+{"M": 861, "u": 431, "method": "pqr formula (proved in README)", "residues": {"3": 0, "7": 0, "21": 1, "41": 0, "123": 83, "287": 2, "861": 4}}
+{"M": 863, "u": 862, "method": "prime-power formula", "residues": {"863": 0}}
+{"M": 865, "u": 687, "method": "pq formula", "residues": {"5": 0, "173": 0, "865": 1}}
+{"M": 867, "u": 524, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "17": 0, "51": 37, "289": 65, "867": 1}}
+{"M": 869, "u": 779, "method": "pq formula", "residues": {"11": 0, "79": 0, "869": 1}}
+{"M": 871, "u": 791, "method": "pq formula", "residues": {"13": 0, "67": 0, "871": 1}}
+{"M": 873, "u": 476, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "97": 0, "291": 98, "873": 2}}
+{"M": 875, "u": 533, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "7": 0, "25": 19, "35": 13, "125": 124, "175": 72, "875": 1}}
+{"M": 877, "u": 876, "method": "prime-power formula", "residues": {"877": 0}}
+{"M": 879, "u": 583, "method": "pq formula", "residues": {"3": 0, "293": 0, "879": 1}}
+{"M": 881, "u": 880, "method": "prime-power formula", "residues": {"881": 0}}
+{"M": 883, "u": 882, "method": "prime-power formula", "residues": {"883": 0}}
+{"M": 885, "u": 399, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "59": 0, "177": 119, "295": 2, "885": 4}}
+{"M": 887, "u": 886, "method": "prime-power formula", "residues": {"887": 0}}
+{"M": 889, "u": 755, "method": "pq formula", "residues": {"7": 0, "127": 0, "889": 1}}
+{"M": 891, "u": 370, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 2, "11": 0, "27": 17, "33": 16, "81": 80, "99": 58, "297": 266, "891": 1}}
+{"M": 893, "u": 827, "method": "pq formula", "residues": {"19": 0, "47": 0, "893": 1}}
+{"M": 895, "u": 711, "method": "pq formula", "residues": {"5": 0, "179": 0, "895": 1}}
+{"M": 897, "u": 491, "method": "pqr formula (proved in README)", "residues": {"3": 0, "13": 0, "23": 0, "39": 1, "69": 47, "299": 2, "897": 4}}
+{"M": 899, "u": 839, "method": "pq formula", "residues": {"29": 0, "31": 0, "899": 1}}
+{"M": 901, "u": 831, "method": "pq formula", "residues": {"17": 0, "53": 0, "901": 1}}
+{"M": 903, "u": 453, "method": "pqr formula (proved in README)", "residues": {"3": 0, "7": 0, "21": 1, "43": 0, "129": 44, "301": 2, "903": 4}}
+{"M": 905, "u": 719, "method": "pq formula", "residues": {"5": 0, "181": 0, "905": 1}}
+{"M": 907, "u": 906, "method": "prime-power formula", "residues": {"907": 0}}
+{"M": 909, "u": 496, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "101": 0, "303": 26, "909": 2}}
+{"M": 911, "u": 910, "method": "prime-power formula", "residues": {"911": 0}}
+{"M": 913, "u": 819, "method": "pq formula", "residues": {"11": 0, "83": 0, "913": 1}}
+{"M": 915, "u": 413, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "61": 0, "183": 62, "305": 2, "915": 4}}
+{"M": 917, "u": 779, "method": "pq formula", "residues": {"7": 0, "131": 0, "917": 1}}
+{"M": 919, "u": 918, "method": "prime-power formula", "residues": {"919": 0}}
+{"M": 921, "u": 611, "method": "pq formula", "residues": {"3": 0, "307": 0, "921": 1}}
+{"M": 923, "u": 839, "method": "pq formula", "residues": {"13": 0, "71": 0, "923": 1}}
+{"M": 925, "u": 678, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "25": 24, "37": 0, "185": 137, "925": 1}}
+{"M": 927, "u": 506, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 7, "103": 0, "309": 149, "927": 1}}
+{"M": 929, "u": 928, "method": "prime-power formula", "residues": {"929": 0}}
+{"M": 931, "u": 730, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"7": 0, "19": 1, "49": 23, "133": 95, "931": 2}}
+{"M": 933, "u": 619, "method": "pq formula", "residues": {"3": 0, "311": 0, "933": 1}}
+{"M": 935, "u": 609, "method": "pqr formula (proved in README)", "residues": {"5": 0, "11": 0, "17": 0, "55": 1, "85": 52, "187": 2, "935": 3}}
+{"M": 937, "u": 936, "method": "prime-power formula", "residues": {"937": 0}}
+{"M": 939, "u": 623, "method": "pq formula", "residues": {"3": 0, "313": 0, "939": 1}}
+{"M": 941, "u": 940, "method": "prime-power formula", "residues": {"941": 0}}
+{"M": 943, "u": 879, "method": "pq formula", "residues": {"23": 0, "41": 0, "943": 1}}
+{"M": 945, "u": 191, "method": "Fang formula (aiXiv:2611.03542, conditional) + annealing witness; MILP incumbent matched, optimality not proved in 900s", "residues": {"3": 0, "5": 4, "7": 1, "9": 1, "15": 11, "21": 17, "27": 16, "35": 0, "45": 13, "63": 44, "105": 32, "135": 61, "189": 187, "315": 76, "945": 515}}
+{"M": 947, "u": 946, "method": "prime-power formula", "residues": {"947": 0}}
+{"M": 949, "u": 863, "method": "pq formula", "residues": {"13": 0, "73": 0, "949": 1}}
+{"M": 951, "u": 631, "method": "pq formula", "residues": {"3": 0, "317": 0, "951": 1}}
+{"M": 953, "u": 952, "method": "prime-power formula", "residues": {"953": 0}}
+{"M": 955, "u": 759, "method": "pq formula", "residues": {"5": 0, "191": 0, "955": 1}}
+{"M": 957, "u": 519, "method": "pqr formula (proved in README)", "residues": {"3": 0, "11": 0, "29": 0, "33": 1, "87": 59, "319": 2, "957": 4}}
+{"M": 959, "u": 815, "method": "pq formula", "residues": {"7": 0, "137": 0, "959": 1}}
+{"M": 961, "u": 929, "method": "prime-power formula", "residues": {"31": 0, "961": 1}}
+{"M": 963, "u": 526, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 5, "107": 0, "321": 1, "963": 2}}
+{"M": 965, "u": 767, "method": "pq formula", "residues": {"5": 0, "193": 0, "965": 1}}
+{"M": 967, "u": 966, "method": "prime-power formula", "residues": {"967": 0}}
+{"M": 969, "u": 539, "method": "pqr formula (proved in README)", "residues": {"3": 0, "17": 0, "19": 0, "51": 1, "57": 20, "323": 2, "969": 4}}
+{"M": 971, "u": 970, "method": "prime-power formula", "residues": {"971": 0}}
+{"M": 973, "u": 827, "method": "pq formula", "residues": {"7": 0, "139": 0, "973": 1}}
+{"M": 975, "u": 347, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "5": 1, "13": 1, "15": 5, "25": 19, "39": 4, "65": 58, "75": 29, "195": 52, "325": 139, "975": 2}}
+{"M": 977, "u": 976, "method": "prime-power formula", "residues": {"977": 0}}
+{"M": 979, "u": 879, "method": "pq formula", "residues": {"11": 0, "89": 0, "979": 1}}
+{"M": 981, "u": 536, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "109": 0, "327": 110, "981": 2}}
+{"M": 983, "u": 982, "method": "prime-power formula", "residues": {"983": 0}}
+{"M": 985, "u": 783, "method": "pq formula", "residues": {"5": 0, "197": 0, "985": 1}}
+{"M": 987, "u": 497, "method": "pqr formula (proved in README)", "residues": {"3": 0, "7": 0, "21": 1, "47": 0, "141": 95, "329": 2, "987": 4}}
+{"M": 989, "u": 923, "method": "pq formula", "residues": {"23": 0, "43": 0, "989": 1}}
+{"M": 991, "u": 990, "method": "prime-power formula", "residues": {"991": 0}}
+{"M": 993, "u": 659, "method": "pq formula", "residues": {"3": 0, "331": 0, "993": 1}}
+{"M": 995, "u": 791, "method": "pq formula", "residues": {"5": 0, "199": 0, "995": 1}}
+{"M": 997, "u": 996, "method": "prime-power formula", "residues": {"997": 0}}
+{"M": 999, "u": 491, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "27": 4, "37": 0, "111": 62, "333": 299, "999": 2}}
+{"M": 1001, "u": 691, "method": "pqr formula (proved in README)", "residues": {"7": 0, "11": 0, "13": 0, "77": 1, "91": 79, "143": 2, "1001": 3}}
+{"M": 1003, "u": 927, "method": "pq formula", "residues": {"17": 0, "59": 0, "1003": 1}}
+{"M": 1005, "u": 455, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "67": 0, "201": 68, "335": 2, "1005": 4}}
+{"M": 1007, "u": 935, "method": "pq formula", "residues": {"19": 0, "53": 0, "1007": 1}}
+{"M": 1009, "u": 1008, "method": "prime-power formula", "residues": {"1009": 0}}
+{"M": 1011, "u": 671, "method": "pq formula", "residues": {"3": 0, "337": 0, "1011": 1}}
+{"M": 1013, "u": 1012, "method": "prime-power formula", "residues": {"1013": 0}}
+{"M": 1015, "u": 633, "method": "pqr formula (proved in README)", "residues": {"5": 0, "7": 0, "29": 0, "35": 1, "145": 117, "203": 2, "1015": 3}}
+{"M": 1017, "u": 556, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 5, "113": 0, "339": 1, "1017": 2}}
+{"M": 1019, "u": 1018, "method": "prime-power formula", "residues": {"1019": 0}}
+{"M": 1021, "u": 1020, "method": "prime-power formula", "residues": {"1021": 0}}
+{"M": 1023, "u": 557, "method": "pqr formula (proved in README)", "residues": {"3": 0, "11": 0, "31": 0, "33": 1, "93": 32, "341": 2, "1023": 4}}
+{"M": 1025, "u": 754, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "25": 7, "41": 1, "205": 164, "1025": 2}}
+{"M": 1027, "u": 935, "method": "pq formula", "residues": {"13": 0, "79": 0, "1027": 1}}
+{"M": 1029, "u": 515, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "7": 0, "21": 20, "49": 26, "147": 97, "343": 148, "1029": 1}}
+{"M": 1031, "u": 1030, "method": "prime-power formula", "residues": {"1031": 0}}
+{"M": 1033, "u": 1032, "method": "prime-power formula", "residues": {"1033": 0}}
+{"M": 1035, "u": 330, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "5": 1, "9": 4, "15": 14, "23": 0, "45": 19, "69": 20, "115": 45, "207": 43, "345": 302, "1035": 2}}
+{"M": 1037, "u": 959, "method": "pq formula", "residues": {"17": 0, "61": 0, "1037": 1}}
+{"M": 1039, "u": 1038, "method": "prime-power formula", "residues": {"1039": 0}}
+{"M": 1041, "u": 691, "method": "pq formula", "residues": {"3": 0, "347": 0, "1041": 1}}
+{"M": 1043, "u": 887, "method": "pq formula", "residues": {"7": 0, "149": 0, "1043": 1}}
+{"M": 1045, "u": 687, "method": "pqr formula (proved in README)", "residues": {"5": 0, "11": 0, "19": 0, "55": 1, "95": 77, "209": 2, "1045": 3}}
+{"M": 1047, "u": 695, "method": "pq formula", "residues": {"3": 0, "349": 0, "1047": 1}}
+{"M": 1049, "u": 1048, "method": "prime-power formula", "residues": {"1049": 0}}
+{"M": 1051, "u": 1050, "method": "prime-power formula", "residues": {"1051": 0}}
+{"M": 1053, "u": 452, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "13": 0, "27": 7, "39": 35, "81": 67, "117": 86, "351": 268, "1053": 2}}
+{"M": 1055, "u": 839, "method": "pq formula", "residues": {"5": 0, "211": 0, "1055": 1}}
+{"M": 1057, "u": 899, "method": "pq formula", "residues": {"7": 0, "151": 0, "1057": 1}}
+{"M": 1059, "u": 703, "method": "pq formula", "residues": {"3": 0, "353": 0, "1059": 1}}
+{"M": 1061, "u": 1060, "method": "prime-power formula", "residues": {"1061": 0}}
+{"M": 1063, "u": 1062, "method": "prime-power formula", "residues": {"1063": 0}}
+{"M": 1065, "u": 483, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "71": 0, "213": 143, "355": 2, "1065": 4}}
+{"M": 1067, "u": 959, "method": "pq formula", "residues": {"11": 0, "97": 0, "1067": 1}}
+{"M": 1069, "u": 1068, "method": "prime-power formula", "residues": {"1069": 0}}
+{"M": 1071, "u": 386, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "7": 1, "9": 4, "17": 1, "21": 2, "51": 17, "63": 16, "119": 42, "153": 73, "357": 152, "1071": 5}}
+{"M": 1073, "u": 1007, "method": "pq formula", "residues": {"29": 0, "37": 0, "1073": 1}}
+{"M": 1075, "u": 792, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "25": 8, "43": 0, "215": 109, "1075": 1}}
+{"M": 1077, "u": 715, "method": "pq formula", "residues": {"3": 0, "359": 0, "1077": 1}}
+{"M": 1079, "u": 983, "method": "pq formula", "residues": {"13": 0, "83": 0, "1079": 1}}
+{"M": 1081, "u": 1011, "method": "pq formula", "residues": {"23": 0, "47": 0, "1081": 1}}
+{"M": 1083, "u": 662, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "19": 0, "57": 11, "361": 187, "1083": 1}}
+{"M": 1085, "u": 679, "method": "pqr formula (proved in README)", "residues": {"5": 0, "7": 0, "31": 0, "35": 1, "155": 32, "217": 2, "1085": 3}}
+{"M": 1087, "u": 1086, "method": "prime-power formula", "residues": {"1087": 0}}
+{"M": 1089, "u": 497, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 8, "11": 0, "33": 1, "99": 23, "121": 5, "363": 49, "1089": 2}}
+{"M": 1091, "u": 1090, "method": "prime-power formula", "residues": {"1091": 0}}
+{"M": 1093, "u": 1092, "method": "prime-power formula", "residues": {"1093": 0}}
+{"M": 1095, "u": 497, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "73": 0, "219": 74, "365": 2, "1095": 4}}
+{"M": 1097, "u": 1096, "method": "prime-power formula", "residues": {"1097": 0}}
+{"M": 1099, "u": 935, "method": "pq formula", "residues": {"7": 0, "157": 0, "1099": 1}}
+{"M": 1101, "u": 731, "method": "pq formula", "residues": {"3": 0, "367": 0, "1101": 1}}
+{"M": 1103, "u": 1102, "method": "prime-power formula", "residues": {"1103": 0}}
+{"M": 1105, "u": 735, "method": "pqr formula (proved in README)", "residues": {"5": 0, "13": 0, "17": 0, "65": 1, "85": 52, "221": 2, "1105": 3}}
+{"M": 1107, "u": 547, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 1, "27": 25, "41": 1, "123": 35, "369": 293, "1107": 2}}
+{"M": 1109, "u": 1108, "method": "prime-power formula", "residues": {"1109": 0}}
+{"M": 1111, "u": 999, "method": "pq formula", "residues": {"11": 0, "101": 0, "1111": 1}}
+{"M": 1113, "u": 563, "method": "pqr formula (proved in README)", "residues": {"3": 0, "7": 0, "21": 1, "53": 0, "159": 107, "371": 2, "1113": 4}}
+{"M": 1115, "u": 887, "method": "pq formula", "residues": {"5": 0, "223": 0, "1115": 1}}
+{"M": 1117, "u": 1116, "method": "prime-power formula", "residues": {"1117": 0}}
+{"M": 1119, "u": 743, "method": "pq formula", "residues": {"3": 0, "373": 0, "1119": 1}}
+{"M": 1121, "u": 1043, "method": "pq formula", "residues": {"19": 0, "59": 0, "1121": 1}}
+{"M": 1123, "u": 1122, "method": "prime-power formula", "residues": {"1123": 0}}
+{"M": 1125, "u": 346, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "5": 1, "9": 1, "15": 5, "25": 22, "45": 43, "75": 68, "125": 17, "225": 187, "375": 239, "1125": 2}}
+{"M": 1127, "u": 894, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"7": 0, "23": 0, "49": 2, "161": 4, "1127": 1}}
+{"M": 1129, "u": 1128, "method": "prime-power formula", "residues": {"1129": 0}}
+{"M": 1131, "u": 629, "method": "pqr formula (proved in README)", "residues": {"3": 0, "13": 0, "29": 0, "39": 1, "87": 59, "377": 2, "1131": 4}}
+{"M": 1133, "u": 1019, "method": "pq formula", "residues": {"11": 0, "103": 0, "1133": 1}}
+{"M": 1135, "u": 903, "method": "pq formula", "residues": {"5": 0, "227": 0, "1135": 1}}
+{"M": 1137, "u": 755, "method": "pq formula", "residues": {"3": 0, "379": 0, "1137": 1}}
+{"M": 1139, "u": 1055, "method": "pq formula", "residues": {"17": 0, "67": 0, "1139": 1}}
+{"M": 1141, "u": 971, "method": "pq formula", "residues": {"7": 0, "163": 0, "1141": 1}}
+{"M": 1143, "u": 626, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 8, "127": 0, "381": 1, "1143": 2}}
+{"M": 1145, "u": 911, "method": "pq formula", "residues": {"5": 0, "229": 0, "1145": 1}}
+{"M": 1147, "u": 1079, "method": "pq formula", "residues": {"31": 0, "37": 0, "1147": 1}}
+{"M": 1149, "u": 763, "method": "pq formula", "residues": {"3": 0, "383": 0, "1149": 1}}
+{"M": 1151, "u": 1150, "method": "prime-power formula", "residues": {"1151": 0}}
+{"M": 1153, "u": 1152, "method": "prime-power formula", "residues": {"1153": 0}}
+{"M": 1155, "u": 300, "method": "Bendkule 3qrs formula (aiXiv:2612.03873) + annealing witness", "residues": {"3": 2, "5": 2, "7": 2, "11": 3, "15": 4, "21": 12, "33": 6, "35": 31, "55": 20, "77": 13, "105": 1, "165": 160, "231": 216, "385": 155, "1155": 1131}}
+{"M": 1157, "u": 1055, "method": "pq formula", "residues": {"13": 0, "89": 0, "1157": 1}}
+{"M": 1159, "u": 1079, "method": "pq formula", "residues": {"19": 0, "61": 0, "1159": 1}}
+{"M": 1161, "u": 575, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 8, "27": 2, "43": 1, "129": 22, "387": 127, "1161": 4}}
+{"M": 1163, "u": 1162, "method": "prime-power formula", "residues": {"1163": 0}}
+{"M": 1165, "u": 927, "method": "pq formula", "residues": {"5": 0, "233": 0, "1165": 1}}
+{"M": 1167, "u": 775, "method": "pq formula", "residues": {"3": 0, "389": 0, "1167": 1}}
+{"M": 1169, "u": 995, "method": "pq formula", "residues": {"7": 0, "167": 0, "1169": 1}}
+{"M": 1171, "u": 1170, "method": "prime-power formula", "residues": {"1171": 0}}
+{"M": 1173, "u": 663, "method": "pqr formula (proved in README)", "residues": {"3": 0, "17": 0, "23": 0, "51": 1, "69": 47, "391": 2, "1173": 4}}
+{"M": 1175, "u": 868, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"5": 0, "25": 9, "47": 0, "235": 211, "1175": 1}}
+{"M": 1177, "u": 1059, "method": "pq formula", "residues": {"11": 0, "107": 0, "1177": 1}}
+{"M": 1179, "u": 646, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "9": 8, "131": 0, "393": 76, "1179": 1}}
+{"M": 1181, "u": 1180, "method": "prime-power formula", "residues": {"1181": 0}}
+{"M": 1183, "u": 916, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"7": 0, "13": 0, "91": 8, "169": 81, "1183": 1}}
+{"M": 1185, "u": 539, "method": "pqr formula (proved in README)", "residues": {"3": 0, "5": 0, "15": 1, "79": 0, "237": 80, "395": 2, "1185": 4}}
+{"M": 1187, "u": 1186, "method": "prime-power formula", "residues": {"1187": 0}}
+{"M": 1189, "u": 1119, "method": "pq formula", "residues": {"29": 0, "41": 0, "1189": 1}}
+{"M": 1191, "u": 791, "method": "pq formula", "residues": {"3": 0, "397": 0, "1191": 1}}
+{"M": 1193, "u": 1192, "method": "prime-power formula", "residues": {"1193": 0}}
+{"M": 1195, "u": 951, "method": "pq formula", "residues": {"5": 0, "239": 0, "1195": 1}}
+{"M": 1197, "u": 438, "method": "MILP exact (HiGHS, solver-trusted optimality)", "residues": {"3": 0, "7": 1, "9": 7, "19": 1, "21": 20, "57": 17, "63": 55, "133": 0, "171": 85, "399": 329, "1197": 2}}
+{"M": 1199, "u": 1079, "method": "pq formula", "residues": {"11": 0, "109": 0, "1199": 1}}
+{"M": 1201, "u": 1200, "method": "prime-power formula", "residues": {"1201": 0}}
